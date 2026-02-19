@@ -1,3 +1,16 @@
+# Table of Contents
+1. [My Topic Title](#heading-1)
+2. [My topic subtitle](#this-is-a-long-title)
+
+
+
+# Heading 1
+
+## Heading 2
+
+### This is a long title
+
+
 Syntax:
 
 | col1 | col2 | col3 |
